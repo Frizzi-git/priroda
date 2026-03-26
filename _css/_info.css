@@ -1,0 +1,46 @@
+ .info-grid {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 50px;
+     margin-top: 60px;
+     max-width: 1200px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ .info-item {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: flex-start;
+ }
+
+ .info-item .number {
+     font-weight: bold;
+     margin-bottom: 10px;
+     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+ }
+
+ .info-item {
+     font-size: 16px;
+     line-height: 1.5;
+     margin-bottom: 15px;
+
+ }
+
+ .cta-button {
+     background-color: white;
+     color: #333;
+     padding: 15px 30px;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+     margin-top: 50px;
+     transition: background-color 0.3s ease, color 0.3s ease;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+ }
+
+ .cta-button:hover {
+     background-color: #ddd;
+     color: #000;
+ }
